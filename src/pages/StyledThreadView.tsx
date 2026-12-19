@@ -52,13 +52,13 @@ const StyledThreadView: React.FC = () => {
 
             <BasicCommentList styled={true} />
 
-            <Link to="/">
+            <Link to="/topics"> 
                 <Button variant="contained" color="secondary">
-                    {"Back to threads"}
+                    {"Go to Topics View Page"}
                 </Button>
             </Link>
         </div>
-    );
+    ); // change link to topics view page instead of home page
 };
 
 export default StyledThreadView;

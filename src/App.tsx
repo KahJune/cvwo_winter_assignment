@@ -1,6 +1,7 @@
 import Home from "./pages/Home";
 import BasicThreadView from "./pages/BasicThreadView";
 import StyledThreadView from "./pages/StyledThreadView";
+import TopicsView from "./pages/TopicsView"; // import TopicsView component
 import React from "react";
 import "./App.css";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
@@ -23,11 +24,12 @@ const App: React.FC = () => {
                         <Route path="/thread/1" element={<BasicThreadView />} />
                         <Route path="/thread/1/styled" element={<StyledThreadView />} />
                         <Route path="/" element={<Home />} />
+                        <Route path="/topics" element={<TopicsView />} />
                     </Routes>
                 </BrowserRouter>
             </ThemeProvider>
         </div>
-    );
+    ); // add a link to topics view page at the browser router
 };
 
 export default App;
